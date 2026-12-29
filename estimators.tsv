@@ -1,0 +1,5 @@
+estimator	value	n_numerator	n_denominator	stratum	note
+ADR	0.709632	1002	1412	all	primary endpoint; low ADR is itself a result
+CR	0.849301	851	1002	assessable_only	conditional on assessable units; never extrapolated
+AGR	0.000000	0	313	family_source=27	panel sensitivity upper bound; not novel gene discovery
+AGR	0.000000	0	590	family_source=88	panel sensitivity upper bound; not novel gene discovery

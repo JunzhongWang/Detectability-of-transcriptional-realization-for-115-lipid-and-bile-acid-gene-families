@@ -1,0 +1,13 @@
+{
+  "stage": "S9",
+  "generated_utc": "2026-12-18T03:06:21Z",
+  "random_seed": "1128035269",
+  "random_seed_source": "int(sha256(s2_params.env)[:8],16) (CW-20261218-02; derived from params_sha256)",
+  "params_sha256": "433c73c5ce7bf330e060841ef9cd230dd589ecb16762eff0d736c31efd110404",
+  "n_files": 38,
+  "n_reference_only": 1,
+  "reference_only_list": "reference_only.sha256",
+  "contract": "S2_输入契约_v0.1_20261209.md §17",
+  "frozen_interfaces": "CW-20261218-04 §3.2/§3.3",
+  "note": "read-only collection; upstream deliverables are never modified"
+}

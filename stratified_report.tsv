@@ -1,0 +1,12 @@
+estimator	dimension	stratum	value	n_numerator	n_denominator
+ADR	DNA_abundance	high	0.853868	596	698
+ADR	DNA_abundance	low	0.568627	406	714
+ADR	gene_length	NA	NA	NA	NA
+ADR	family_source	27	0.900804	336	373
+ADR	family_source	88	0.641001	666	1039
+ADR	effective_mRNA_reads	high	0.713450	488	684
+ADR	effective_mRNA_reads	low	0.706044	514	728
+ADR	GC	NA	NA	NA	NA
+ADR	rRNA_residual_rate	high	0.709531	469	661
+ADR	rRNA_residual_rate	low	0.709720	533	751
+ADR	assembly_depth	NA	NA	NA	NA

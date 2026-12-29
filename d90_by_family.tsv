@@ -1,0 +1,101 @@
+family	n_calibration_samples	N_f_100	D90_reads	calibratable	note
+12ahsdh_final	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+12bhsdh_final	5	4	10942400	1	first passing level=25% (target_frac=0.900000)
+3ahsdh_nadh_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+3ahsdh_nadph_final	5	5	10942400	1	first passing level=25% (target_frac=0.900000)
+3ahsdh_steroid_final	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+3bhsdh_nadh_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+3bhsdh_nadph_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+7ahsdh_nadh_final	5	5	43769602	1	first passing level=100% (target_frac=0.900000)
+7ahsdh_nadh_nonsteroidal_final	5	2	2188480	1	first passing level=5% (target_frac=0.900000)
+7ahsdh_nadph_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+7bhsdh_final	5	2	2188480	1	first passing level=5% (target_frac=0.900000)
+AfAas1	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+BSH_g_final	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+BSH_t_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiA1_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiA2_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiB_final	5	1	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiCD_final	5	1	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiE_final	5	3	10942400	1	first passing level=25% (target_frac=0.900000)
+BaiF_final	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+BaiG_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiH_final	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+BaiK_final	5	3	43769602	1	first passing level=100% (target_frac=0.900000)
+BaiN_final	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+BtSULT	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+CLA-ER	5	4	43769602	1	first passing level=100% (target_frac=0.900000)
+CLA-HY	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+FRD1	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+FRD3	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+HsaD	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+HsaE	5	1	10942400	1	first passing level=25% (target_frac=0.900000)
+HsaF	5	2	43769602	1	first passing level=100% (target_frac=0.900000)
+MGLL	5	3	43769602	1	first passing level=100% (target_frac=0.900000)
+SPT	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+aasC	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+aceA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+acnA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+acnB	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+betA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+betB	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+cutC	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+cutD	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+cysC	5	1	2188480	1	first passing level=5% (target_frac=0.900000)
+cysD	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+dhaK	5	1	4376960	1	first passing level=10% (target_frac=0.900000)
+dhaT	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+dhbC	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+dhbE	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadB	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadD	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadE	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadH	5	2	2188480	1	first passing level=5% (target_frac=0.900000)
+fadI	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadK	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fadL	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fakA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+fakB2	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+frhD	5	5	10942400	1	first passing level=25% (target_frac=0.900000)
+gadA	5	3	2188480	1	first passing level=5% (target_frac=0.900000)
+glcB	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+gldA	5	4	2188480	1	first passing level=5% (target_frac=0.900000)
+glpA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+glpB	5	5	10942400	1	first passing level=25% (target_frac=0.900000)
+glpC	5	5	10942400	1	first passing level=25% (target_frac=0.900000)
+glpD	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+glpK	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+hypS	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+ismA	5	2	21884801	1	first passing level=50% (target_frac=0.900000)
+kstD	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+mdh	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+menA	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+menB	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+menC	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+menE	5	1	10942400	1	first passing level=25% (target_frac=0.900000)
+mqnC	5	4	10942400	1	first passing level=25% (target_frac=0.900000)
+narG_eco	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+narI	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+narI_eco	5	1	43769602	1	first passing level=100% (target_frac=0.900000)
+nqrE	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nqrF	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nqr_j1	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nqr_j2	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nqr_j3	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nqr_j4	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nuoH	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nuoK	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+nuoL	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+nuo_j1	5	1	2188480	1	first passing level=5% (target_frac=0.900000)
+nuo_j10	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nuo_j11	5	5	21884801	1	first passing level=50% (target_frac=0.900000)
+nuo_j2	5	1	2188480	1	first passing level=5% (target_frac=0.900000)
+nuo_j5	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+nuo_j6	5	5	4376960	1	first passing level=10% (target_frac=0.900000)
+nuo_j8	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+nuo_j9	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+ribE	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+sdhA	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort
+tpiA	5	5	2188480	1	first passing level=5% (target_frac=0.900000)
+yoaE	5	0	NA	0	N_f(100%)=0; family not calibratable in this cohort

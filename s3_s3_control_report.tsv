@@ -1,0 +1,8 @@
+check	status	detail
+QC_pass_samples	PASS	17 samples with qc_flag=PASS
+DNA_positive_control	INFO	6/6 pilot-closed families present in dna_family_matrix.tsv
+Technical_positive_control	INFO	4/4 housekeeping domains show RNA signal in QC-pass samples (reads>=5)
+S3_gate	PASS	technical positive control signal present; biological interpretation allowed
+Panel_reference_only	INFO	0/8 panel families show RNA signal; REPORT ONLY, never a gate (CW-20261218-03)
+Negative_taxon	DEFER	Lachnospiraceae negative control to be wired to S4 taxonomy output; bai>=N operon rule is FORBIDDEN (pilot 8/8 false positive); BaiE uses its own calibrated threshold
+Negative_decoy_hmm	DEFER	P1 node-block-shuffle decoy fixed by CW-20261219-02; local script self-tested, cloud decoy build + hmmsearch NOT run (authorisation pending); background hit rate NOT a result

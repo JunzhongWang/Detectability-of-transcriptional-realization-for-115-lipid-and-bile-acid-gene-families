@@ -1,0 +1,15 @@
+{
+  "stage": "S2",
+  "generated_utc": "2026-12-18T03:06:21Z",
+  "fastp_version": "fastp 0.23.4",
+  "bowtie2_version": "/usr/bin/bowtie2-align-s version 2.5.2",
+  "hmmscan_version": "# HMMER 3.4 (Aug 2023); http://hmmer.org/",
+  "rrna_ref_fasta_gz_sha256": "9d14ff807d81eb579248c41ea0af6c4c15d1c60154b40bdf8a2e9a16a7de7105",
+  "rrna_index_bt2_digest": "83bfce8b9757078c4ee890c0c703991371d7991a9fec5892cf04fc9099b65d6a",
+  "rrna_index_sha256_list": "/data/f1c/logs/s2_g0_rrna_build.tsv",
+  "params_sha256": "433c73c5ce7bf330e060841ef9cd230dd589ecb16762eff0d736c31efd110404",
+  "rRNA_index_prefix": "/data/ref/rrna_smr_v6.0.2/smr_v6.0.2_default_db",
+  "random_seed": "1128035269",
+  "random_seed_source": "int(sha256(s2_params.env)[:8],16) (CW-20261218-02; derived from params_sha256)",
+  "note": "versions and hashes captured at runtime; seed read from design-approved s2_seed.env; no value is invented in the contract"
+}

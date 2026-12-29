@@ -1,0 +1,2 @@
+n_permutations	min_resolution	CR_observed	verdict
+20	0.047619	0.849301	真实配对 CR 偏离零分布范围（描述性观察，非显著性检验）；描述性零分布参照，不得作显著性宣称

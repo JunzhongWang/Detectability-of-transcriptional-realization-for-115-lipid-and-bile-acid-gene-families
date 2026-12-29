@@ -1,0 +1,603 @@
+family	sample	state	cause_dimension	detail
+12bhsdh_final	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=10942400
+12bhsdh_final	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+3ahsdh_nadph_final	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=10942400
+3ahsdh_nadph_final	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+3ahsdh_steroid_final	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+3ahsdh_steroid_final	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel42	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+3ahsdh_steroid_final	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel01	consistent	depth	effective_mRNA_reads=36027642 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel01	consistent	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel10	consistent	depth	effective_mRNA_reads=23919762 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel10	consistent	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel13	consistent	depth	effective_mRNA_reads=35389828 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel28	consistent	depth	effective_mRNA_reads=22869802 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel32	consistent	depth	effective_mRNA_reads=29581222 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel32	consistent	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel35	consistent	depth	effective_mRNA_reads=18018666 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel35	consistent	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+7ahsdh_nadh_final	Ahn.Mel37	consistent	depth	effective_mRNA_reads=24032472 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel38	consistent	depth	effective_mRNA_reads=27989840 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel42	consistent	depth	effective_mRNA_reads=28795978 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel43	consistent	depth	effective_mRNA_reads=36057646 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel46	consistent	depth	effective_mRNA_reads=20577520 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel47	consistent	depth	effective_mRNA_reads=11530448 < D90=43769602
+7ahsdh_nadh_final	Ahn.Mel47	consistent	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+AfAas1	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+AfAas1	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+AfAas1	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+AfAas1	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+AfAas1	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+AfAas1	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+AfAas1	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+AfAas1	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+AfAas1	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+BaiI_final	Ahn.Mel28	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+BaiK_final	Ahn.Mel01	consistent	depth	effective_mRNA_reads=36027642 < D90=43769602
+BaiK_final	Ahn.Mel01	consistent	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+BaiK_final	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=43769602
+BaiK_final	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+BaiK_final	Ahn.Mel10	below_LOD	depth	effective_mRNA_reads=23919762 < D90=43769602
+BaiK_final	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+BaiK_final	Ahn.Mel13	consistent	depth	effective_mRNA_reads=35389828 < D90=43769602
+BaiK_final	Ahn.Mel28	consistent	depth	effective_mRNA_reads=22869802 < D90=43769602
+BaiK_final	Ahn.Mel32	below_LOD	depth	effective_mRNA_reads=29581222 < D90=43769602
+BaiK_final	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+BaiK_final	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+BaiK_final	Ahn.Mel37	below_LOD	depth	effective_mRNA_reads=24032472 < D90=43769602
+BaiK_final	Ahn.Mel38	consistent	depth	effective_mRNA_reads=27989840 < D90=43769602
+BaiK_final	Ahn.Mel42	consistent	depth	effective_mRNA_reads=28795978 < D90=43769602
+BaiK_final	Ahn.Mel43	consistent	depth	effective_mRNA_reads=36057646 < D90=43769602
+BaiK_final	Ahn.Mel46	consistent	depth	effective_mRNA_reads=20577520 < D90=43769602
+BaiK_final	Ahn.Mel47	below_LOD	depth	effective_mRNA_reads=11530448 < D90=43769602
+BaiK_final	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+CLA-ER	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=43769602
+CLA-ER	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+CLA-ER	Ahn.Mel10	consistent	depth	effective_mRNA_reads=23919762 < D90=43769602
+CLA-ER	Ahn.Mel10	consistent	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+CLA-ER	Ahn.Mel13	consistent	depth	effective_mRNA_reads=35389828 < D90=43769602
+CLA-ER	Ahn.Mel32	consistent	depth	effective_mRNA_reads=29581222 < D90=43769602
+CLA-ER	Ahn.Mel32	consistent	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+CLA-ER	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+CLA-ER	Ahn.Mel35	consistent	depth	effective_mRNA_reads=18018666 < D90=43769602
+CLA-ER	Ahn.Mel35	consistent	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+CLA-ER	Ahn.Mel37	below_LOD	depth	effective_mRNA_reads=24032472 < D90=43769602
+CLA-ER	Ahn.Mel38	consistent	depth	effective_mRNA_reads=27989840 < D90=43769602
+CLA-ER	Ahn.Mel43	consistent	depth	effective_mRNA_reads=36057646 < D90=43769602
+CLA-ER	Ahn.Mel46	consistent	depth	effective_mRNA_reads=20577520 < D90=43769602
+CLA-HY	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+CLA-HY	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+CLA-HY	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+CLA-HY	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+CLA-HY	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel28	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+CLA-HY	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+CLA-HY	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+CLA-HY	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+CLA-HY	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+HsaD	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaD	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+HsaD	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaD	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+HsaD	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaD	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaF	Ahn.Mel10	below_LOD	depth	effective_mRNA_reads=23919762 < D90=43769602
+HsaF	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+HsaF	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+HsaF	Ahn.Mel43	consistent	depth	effective_mRNA_reads=36057646 < D90=43769602
+HsaG	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaG	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+HsaG	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaG	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+HsaG	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+HsaG	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+MGLL	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=43769602
+MGLL	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+MGLL	Ahn.Mel10	below_LOD	depth	effective_mRNA_reads=23919762 < D90=43769602
+MGLL	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+MGLL	Ahn.Mel13	below_LOD	depth	effective_mRNA_reads=35389828 < D90=43769602
+MGLL	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+MGLL	Ahn.Mel43	consistent	depth	effective_mRNA_reads=36057646 < D90=43769602
+aasC	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+aasC	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+aasC	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+aasC	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+aasC	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+aasC	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aasC	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+aasC	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+aceA	Ahn.Mel10	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel10	consistent	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+aceA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+aceA	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+aceA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+acnA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+acnA	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+acnA	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+acnA	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+acnA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+acnA	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+acnA	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnA	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+acnB	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnB	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+acnB	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnB	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+acnB	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnB	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+acnB	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnB	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+acnB	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+betA	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betA	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+betA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+betA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+betB	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+betB	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+betB	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+betB	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+betB	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+betB	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+cutC	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+cutC	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+cutC	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+cutC	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+cutC	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+cutC	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+cutC	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+cutC	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+dhbE	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+dhbE	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+dhbE	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+dhbE	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+dhbE	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadB	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadB	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadB	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadB	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadD	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadD	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadD	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadD	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+fadD	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadE	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadE	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadE	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadE	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadI	Ahn.Mel10	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel10	consistent	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadI	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadI	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadI	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+fadK	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadK	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadK	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadK	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+fadK	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+fadK	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+fadK	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadK	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+fadL	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+fadL	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fadL	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fadL	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fadL	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+fadL	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+fadL	Ahn.Mel37	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+fadL	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fadL	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+fakA	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+fakA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+fakA	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+fakA	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+fakA	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+fakA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+fakA	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+fakA	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+fakA	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+frhD	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=10942400
+frhD	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glcB	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glcB	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glcB	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glcB	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+glcB	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glcB	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glcB	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glcB	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+glpA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glpA	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+glpA	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+glpA	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+glpA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+glpA	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpA	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+glpB	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=10942400
+glpB	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glpC	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=10942400
+glpC	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glpD	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glpD	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+glpD	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+glpD	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+glpD	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+glpD	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+glpD	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpD	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+glpK	Ahn.Mel01	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel01	consistent	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+glpK	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+glpK	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+glpK	Ahn.Mel13	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+glpK	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+glpK	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+glpK	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+glpK	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+glpK	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+ismA	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=21884801
+ismA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+kstD	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+menC	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+menC	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+menC	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menC	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+menE	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=10942400
+menE	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+mqnC	Ahn.Mel04	consistent	depth	effective_mRNA_reads=9756982 < D90=10942400
+mqnC	Ahn.Mel04	consistent	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+narG_eco	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+narG_eco	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+narG_eco	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+narG_eco	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narG_eco	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+narG_eco	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+narI	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+narI	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+narI	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+narI	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+narI_eco	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=43769602
+narI_eco	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+narI_eco	Ahn.Mel10	below_LOD	depth	effective_mRNA_reads=23919762 < D90=43769602
+narI_eco	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+narI_eco	Ahn.Mel28	below_LOD	depth	effective_mRNA_reads=22869802 < D90=43769602
+narI_eco	Ahn.Mel34	consistent	depth	effective_mRNA_reads=36584642 < D90=43769602
+narI_eco	Ahn.Mel43	below_LOD	depth	effective_mRNA_reads=36057646 < D90=43769602
+nuoL	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+nuoL	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+nuoL	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+nuoL	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+nuoL	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+nuoL	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+nuoL	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+nuoL	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuoL	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+nuo_j11	Ahn.Mel04	below_LOD	depth	effective_mRNA_reads=9756982 < D90=21884801
+nuo_j11	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+nuo_j11	Ahn.Mel35	consistent	depth	effective_mRNA_reads=18018666 < D90=21884801
+nuo_j11	Ahn.Mel35	consistent	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+nuo_j11	Ahn.Mel46	consistent	depth	effective_mRNA_reads=20577520 < D90=21884801
+nuo_j11	Ahn.Mel47	consistent	depth	effective_mRNA_reads=11530448 < D90=21884801
+nuo_j11	Ahn.Mel47	consistent	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+nuo_j8	Ahn.Mel01	consistent	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel01	consistent	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+nuo_j8	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+nuo_j8	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+nuo_j8	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+nuo_j8	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+nuo_j8	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+nuo_j8	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+nuo_j8	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+nuo_j8	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+sdhA	Ahn.Mel01	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel01	below_LOD	rRNA_residual	rRNA_residual_rate=0.122589 above cohort median 0.108925
+sdhA	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+sdhA	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+sdhA	Ahn.Mel13	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel19	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel19	below_LOD	rRNA_residual	rRNA_residual_rate=0.146053 above cohort median 0.108925
+sdhA	Ahn.Mel26	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel32	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel32	below_LOD	rRNA_residual	rRNA_residual_rate=0.133331 above cohort median 0.108925
+sdhA	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel35	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel35	below_LOD	rRNA_residual	rRNA_residual_rate=0.328237 above cohort median 0.108925
+sdhA	Ahn.Mel37	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel38	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel42	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925
+sdhA	Ahn.Mel46	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel47	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+sdhA	Ahn.Mel47	below_LOD	rRNA_residual	rRNA_residual_rate=0.638336 above cohort median 0.108925
+yoaE	Ahn.Mel04	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel04	below_LOD	rRNA_residual	rRNA_residual_rate=0.183195 above cohort median 0.108925
+yoaE	Ahn.Mel10	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel10	below_LOD	rRNA_residual	rRNA_residual_rate=0.318273 above cohort median 0.108925
+yoaE	Ahn.Mel28	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel34	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel43	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel44	below_LOD	panel_gap	family not calibratable in S6 (D90=NA)
+yoaE	Ahn.Mel44	below_LOD	rRNA_residual	rRNA_residual_rate=0.157157 above cohort median 0.108925

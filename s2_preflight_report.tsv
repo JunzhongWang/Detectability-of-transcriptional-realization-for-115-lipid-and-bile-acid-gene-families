@@ -1,0 +1,16 @@
+check	status	detail
+P1_finished	PASS	no diamond blastx process
+S1_finalize	PASS	ACCEPTANCE present, no MISSING_/SIZE_MISMATCH
+RNA_34_files	PASS	34/34 RNA FASTQ present
+WGS_informational	PASS	34/34 WGS present (NOT an S2 gate)
+RNA_md5	DEFER	run again with --with-md5 AFTER P1 finishes
+HMM_115	PASS	88+27=115 real HMM; raw *.hmm=230, AppleDouble ._*=118 excluded
+HMM_manifest	PASS	115 rows
+host_index	PASS	/data/ref/hg38/hg38_index.*.bt2
+tool_fastp	PASS	/usr/bin/fastp
+tool_bowtie2	PASS	/usr/bin/bowtie2
+tool_hmmscan	PASS	/usr/bin/hmmscan
+tool_hmmsearch	PASS	/usr/bin/hmmsearch
+tool_python3	PASS	/usr/bin/python3
+G0_rRNA_index	PASS	/data/ref/rrna_smr_v6.0.2/smr_v6.0.2_default_db
+run_manifest	PASS	/data/f1c/s2/s2_run_manifest.json
