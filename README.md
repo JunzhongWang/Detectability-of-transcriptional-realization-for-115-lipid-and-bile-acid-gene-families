@@ -15,7 +15,7 @@ This repository holds the frozen parameters, random seed, analysis scripts, resu
 
 ## One deliverable is archived outside GitHub
 
-`rna_read_assignments.tsv` (235,203,713 bytes; SHA256 `3b4f81e900ce62831f21822c828ebc7c692f9f50d8446e361cce3413c05dbce3`) exceeds GitHub's 100 MB single-file limit. It will be deposited in the Zenodo archive of this package, whose persistent identifier will be added at the proof stage; until then this file is held in the authors' local frozen archive. Its checksum remains listed in `deliverables.sha256`, so the complete 38-file set is verifiable once the archived copy is retrieved. No derived or split copy of this table is distributed in this repository.
+`rna_read_assignments.tsv` (235,203,713 bytes; SHA256 `3b4f81e900ce62831f21822c828ebc7c692f9f50d8446e361cce3413c05dbce3`) exceeds GitHub's 100 MB single-file limit. It is deposited in the Zenodo archive of this package (doi:10.5281/zenodo.25757769) as 24 gzip parts, `rna_read_assignments.tsv.gz.part01`-`rna_read_assignments.tsv.gz.part24` (30,332,408 bytes in total); reassemble with `cat rna_read_assignments.tsv.gz.part* > rna_read_assignments.tsv.gz; gunzip rna_read_assignments.tsv.gz`. Its checksum remains listed in `deliverables.sha256`, so the complete 38-file set is verifiable once the archived copy is retrieved and reassembled. No derived or split copy of this table is distributed in this repository.
 
 ## Data sources (all public)
 
@@ -38,4 +38,4 @@ The third-party 115-HMM panel is **not** redistributed in this repository; obtai
 
 Please cite the accompanying manuscript. Analysis code is released under the MIT license (`LICENSE`); derived data are released under a CC0 1.0 waiver (`LICENSE-DATA`). Third-party HMM resources retain their CC BY 4.0 terms. A summary of AI-generated outputs is supplied as supplementary material to the manuscript.
 
-**Zenodo archive DOI:** to be added at the proof stage.
+**Zenodo archive DOI:** 10.5281/zenodo.25757769 (concept DOI 10.5281/zenodo.25757768; 50 files; CC0 1.0, open access).
