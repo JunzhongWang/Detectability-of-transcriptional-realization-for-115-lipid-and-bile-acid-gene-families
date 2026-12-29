@@ -6,7 +6,7 @@ This repository holds the frozen parameters, random seed, analysis scripts, resu
 
 ## Contents
 
-- `scripts/` — 17 stage scripts (S2-S9) covering RNA quality control, gene-catalog probing, family counting, D90 calibration, assessability, the descriptive permutation null and package assembly.
+- `scripts/` — 17 stage scripts (S4-S9) plus one shared helper (`f1c_common.py`), 18 files in total: gene-catalog probing, family counting, D90 calibration, assessability, the descriptive permutation null and package assembly. S2 inputs and run parameters are recorded in the root-level files listed below.
 - Root-level TSV/JSON files — frozen result tables, run manifests, preflight reports and parameter/seed files.
 - `S2_输入契约_v0.1_20261209.md` and `F1_预注册口径冻结与数据契约补登记_20261218.md` — frozen input-contract and pre-analysis specification records (in Chinese); both are part of the 38 deliverables.
 - `deliverables.sha256` — SHA256 of all **38** reproduction-package deliverables.
@@ -15,7 +15,7 @@ This repository holds the frozen parameters, random seed, analysis scripts, resu
 
 ## One deliverable is archived outside GitHub
 
-`rna_read_assignments.tsv` (235,203,713 bytes; SHA256 `3b4f81e900ce62831f21822c828ebc7c692f9f50d8446e361cce3413c05dbce3`) exceeds GitHub's 100 MB single-file limit. It is deposited in the Zenodo archive of this package; the persistent identifier will be added at the proof stage. Its checksum remains listed in `deliverables.sha256`, so the complete 38-file set is verifiable once the archived copy is retrieved. No derived or split copy of this table is distributed in this repository.
+`rna_read_assignments.tsv` (235,203,713 bytes; SHA256 `3b4f81e900ce62831f21822c828ebc7c692f9f50d8446e361cce3413c05dbce3`) exceeds GitHub's 100 MB single-file limit. It will be deposited in the Zenodo archive of this package, whose persistent identifier will be added at the proof stage; until then this file is held in the authors' local frozen archive. Its checksum remains listed in `deliverables.sha256`, so the complete 38-file set is verifiable once the archived copy is retrieved. No derived or split copy of this table is distributed in this repository.
 
 ## Data sources (all public)
 
@@ -30,8 +30,8 @@ The third-party 115-HMM panel is **not** redistributed in this repository; obtai
 ## Reproduction
 
 1. Verify the 37 files present here: `sha256sum -c deliverables.sha256` (the 38th entry, `rna_read_assignments.tsv`, is retrieved from the Zenodo archive first).
-2. Software versions, reference checksums, the seed and the parameter-file checksum are recorded in `pack_manifest.json` and `s2_run_manifest.json`.
-3. Scripts in `scripts/` follow stage order from S2 through S9; `scripts/s9_pack.py` and `scripts/s9_repro_pack.sh` rebuild the read-only package.
+2. Software versions and reference checksums are recorded in `s2_run_manifest.json`; the seed and parameter-file checksum are in `pack_manifest.json`.
+3. Scripts in `scripts/` follow stage order from S4 through S9 (S2 inputs are supplied as the frozen root-level files); `scripts/s9_pack.py` and `scripts/s9_repro_pack.sh` rebuild the read-only package.
 4. All steps are checkpointed and re-runnable. Result tables named in the manuscript are frozen with checksum records; the external-cohort results use an independent output root with the same file and column names.
 
 ## Citation and license
