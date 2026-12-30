@@ -19,7 +19,7 @@ Generated 2026-12-30 from the frozen 38-deliverable reproduction package. This c
 | rRNA reference | sortmerna v8.0.2 release `smr_v6.0.2_{fast,default,sensitive}_db.fasta.gz`; default is the primary reference; indexed with `bowtie2-build --threads 1` | `s2_params.env`, `s2_run_manifest.json` (gz SHA256 `9d14ff807d81eb579248c41ea0af6c4c15d1c60154b40bdf8a2e9a16a7de7105`) |
 | HMM panel | 115 HMMs = 88 (Valk, `--cut_ga`) + 27 (BileActome, `E <= 1e-3`); manifest `s0/hmm_v0.1_manifest.json` (reference-only, not redistributed) | `s2_params.env`, `reference_only.sha256` |
 | GT-Pro database | `20190723_881species` (name recorded in P1 stage logs) | P1 stage log filenames |
-| DIAMOND (P1 upstream) | **UNVERIFIED** — exact version string is not present in the local frozen assets; it must be read from the stopped cloud instance before any full-pipeline rerun | no local evidence; do not invent |
+| DIAMOND (P1 upstream) | `diamond version 2.1.9` | read from `i-0c600f882a3945150` during the authorized 2026-12-30 read-only startup; the binary resides on the 60 GiB root volume, which is retained |
 
 Python side: pandas / numpy (no version pinned in the frozen pack). Randomness is isolated in S8 via `random.Random(seed)` with the seed below; `f1c_common.deterministic_u` uses SHA256 rather than an RNG, so it is cross-platform reproducible.
 
@@ -59,7 +59,7 @@ Random seed: `1128035269` (from `s2_seed.env`), derived as `int(sha256(s2_params
 | UCSC hg38 | host index (6 `.bt2` files) | built in the P1 cloud stage |
 | uhgp-90 / 115 HMM panel | gene-family annotation | Valk88 Zenodo doi:10.5281/zenodo.20795554; BileActome27 commit-pinned GitHub repository |
 
-The 1 TB cloud volume is only a scratch disk for these public inputs and regenerable intermediates. Re-downloading 1 TB over the same-region S3 path takes about 5 h; the historical full pipeline took 3-4 days.
+The 1 TB cloud volume is only a scratch disk for these public inputs and regenerable intermediates. Re-downloading 1 TB over the same-region S3 path takes about 5 h; the historical full pipeline took 3-4 days. Ten upstream input tables that are **not** part of the 38-item public pack (annotation ambiguity, gene-to-family map, decoy hits, 115-HMM manifest, runner-up sensitivity outputs and the external saturation curve) were salvaged cloud-internally to the 30 GiB volume and locally on 2026-12-30, md5-identical across source / 30 GiB volume / local; see section 5.1.
 
 ## 4. Rerun order
 
@@ -84,7 +84,7 @@ Stage scripts are frozen in `scripts/` (18 entries listed in `deliverables.sha25
 - **20/20** permutation `CR_null` values reproduced exactly with seed `1128035269`; min_resolution and CR_observed reproduced.
 - Result: **20 PASS / 0 FAIL**; main text has 28 distinct six-decimal values (69 tokens).
 
-**Coverage is 18/28, not 28/28 — this is an honest boundary, not a pass mark.** Independently recomputed values: `0.000000`, `0.025342`, `0.047619`, `0.108925`, `0.568627`, `0.638336`, `0.641001`, `0.706044`, `0.709531`, `0.709632`, `0.709720`, `0.713450`, `0.777778`, `0.829341`, `0.845309`, `0.849301`, `0.853868`, `0.900804`.
+**Historical baseline, SUPERSEDED by the 2026-12-30 upstream-chain verification (section 5.1); current coverage is 28/28.** Coverage at the first dry-run was 18/28, an honest boundary rather than a pass mark. Independently recomputed values: `0.000000`, `0.025342`, `0.047619`, `0.108925`, `0.568627`, `0.638336`, `0.641001`, `0.706044`, `0.709531`, `0.709632`, `0.709720`, `0.713450`, `0.777778`, `0.829341`, `0.845309`, `0.849301`, `0.853868`, `0.900804`.
 
 The following 10 values are **not** derivable from the 38-item public pack; they come from S4 sensitivity outputs, external-cohort D90 tables and the two-cohort saturation-curve family sets that live in the supplementary PDF / local archive. Reviewers asking to recompute these require the upstream step, not just this pack:
 
@@ -93,6 +93,19 @@ The following 10 values are **not** derivable from the 38-item public pack; they
 ```
 
 Specifically, `0.920792 = 93/101` needs the external-cohort saturation table; the primary pack has 100 families / 69 detected / 68 calibratable. `0.667314` is the external/primary D90 ratio median, whose 63-row detail is carried in supplementary Table S7 rather than the Zenodo record. These gaps are recorded here rather than back-filled by copying manuscript text.
+
+### 5.1 Upstream-chain verification (2026-12-30, v2)
+
+The ten values listed above are still **not derivable from the 38-item public pack alone**; they need the ten upstream input tables salvaged in section 3. That chain has now been exercised on the local machine with the **unmodified original** `scripts/s4_sensitivity.py` (only `HMM_MANIFEST` was re-pointed in a working copy of `s2_params.env`):
+
+- all four regenerated `sensitivity_*.tsv` outputs are **byte-identical** to the cloud-original copies;
+- `0.920792` (93/101 family-set Jaccard) and `0.667314` (median of the 63 D90 ratios) were recomputed from local frozen tables alone;
+- the remaining eight values were recomputed by the original script: `0.002128`, `0.003773`, `0.019257`, `0.072464`, `0.086445`, `0.104348`, `0.728889`, `0.845528`;
+- **10/10 values reproduce exactly**, so coverage of the main text's 28 distinct six-decimal values is **28/28**;
+- per-file md5 of 321 archived files matches between the local archive and the 30 GiB cloud volume (two independent locations), and the 10 salvaged inputs match between the 1 TB source, the 30 GiB volume and local; the 321 files also still match the 12-27 SHA256 ledger;
+- verification result: **23 PASS / 0 FAIL** (`p0_b_upstream_verify_log_20261230.json`, `p0_md5_dual_location_20261230.json`).
+
+This establishes that the A/B-class recomputation path is exercised, not merely described. It does **not** authorize deletion of any cloud volume: the gate is still `G-DELETE HOLD` (see `F1_卷保留与G-DELETE删除闸门_20261209.md` §13 and §14).
 
 ## 6. Checksum catalogue (38 deliverables)
 
@@ -139,4 +152,4 @@ Specifically, `0.920792 = 93/101` needs the external-cohort saturation table; th
 
 ## 7. Scope
 
-This card does not modify the manuscript, the 38 frozen deliverables, the published Zenodo record (doi:10.5281/zenodo.25757769), or any AWS tag/resource. A published Zenodo record cannot be appended to; any reviewer-driven new table must be released as a new version under the concept doi, leaving the current DOI in the Data availability statement valid.
+This card does not modify the manuscript, the 38 frozen deliverables, the published Zenodo record (doi:10.5281/zenodo.25757769), or any AWS tag/resource. A published Zenodo record cannot be appended to; any reviewer-driven new table must be released as a new version under the concept doi, leaving the current DOI in the Data availability statement valid. The authorized 2026-12-30 startup was read-only for software versions and performed a cloud-internal salvage of ten upstream input tables; it did not detach or delete any volume, change any tag, modify the gate state, or alter the manuscript and the 38 frozen deliverables.
